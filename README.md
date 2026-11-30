@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Hana 👋
 
-<!--
-**ABHSKB/ABHSKB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Engineering student interested in backend development and building practical software projects.
 
-Here are some ideas to get you started:
+### About Me
+- 🎓 Software Engineering student
+- 🌱 Currently learning backend development
+- 💻 Interested in building APIs and backend systems
+- 📚 Always learning and improving my skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+- **Languages:** JavaScript
+- **Frontend:** HTML, CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MySQL
+- **Tools:** Git, GitHub, VS Code
+
+### Projects
+- **Library Management API** — REST API built with Node.js, Express.js, and MySQL.
+- **EthioPay** — Ethiopian payroll system project.
+- More projects coming as I continue learning.
+

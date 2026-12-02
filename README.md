@@ -23,3 +23,8 @@ I'm a Software Engineering student interested in backend development and buildin
 - [EthioPay](https://github.com/ABHSKB/ethiopay-v2) — Ethiopian payroll system project.
 - More projects coming as I continue learning.
 
+### Connect with Me
+
+- [LinkedIn](linkedin.com/in/hana-asrate-9130833a1)
+- [GitHub](https://github.com/ABHSKB)
+

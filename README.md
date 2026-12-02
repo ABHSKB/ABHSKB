@@ -15,8 +15,10 @@ I'm a Software Engineering student interested in backend development and buildin
 - **Database:** MySQL
 - **Tools:** Git, GitHub, VS Code
 
-### Projects
-- **Library Management API** — REST API built with Node.js, Express.js, and MySQL.
-- **EthioPay** — Ethiopian payroll system project.
+
+## Projects
+
+- [Library Management API](https://github.com/ABHSKB/library-management-api) — REST API built with Node.js, Express.js, and MySQL.
+- [EthioPay](https://github.com/ABHSKB/ethiopay-v2) — Ethiopian payroll system project.
 - More projects coming as I continue learning.
 

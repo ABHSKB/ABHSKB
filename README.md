@@ -3,10 +3,11 @@
 I'm a Software Engineering student interested in backend development and building practical software projects.
 
 ### About Me
-- 🎓 Software Engineering student
-- 🌱 Currently learning backend development
-- 💻 Interested in building APIs and backend systems
-- 📚 Always learning and improving my skills
+
+- Software Engineering student at Bahir Dar Institute of Technology
+- Currently developing my backend development skills
+- Interested in building REST APIs and backend systems
+- Continuously learning and improving through practical projects
 
 ### Tech Stack
 - **Languages:** JavaScript
